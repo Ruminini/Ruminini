@@ -1,16 +1,61 @@
-## Hi there 👋
+# Hi, I'm Tobias 👋
 
-<!--
-**Ruminini/Ruminini** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineer | IoT & Automation Enthusiast**
 
-Here are some ideas to get you started:
+I build backend systems, automation tools, and some IoT projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## About Me
+
+* 🎓 B.Sc. in Information Systems (thesis pending)
+* ⚙️ Background in Electromechanics + Software Development
+* 🧠 Focused on automation, backend systems, and IoT
+* 🌱 Currently working on crop prediction models using geospatial data
+* 💡 I enjoy working on practical projects and improving how things work
+
+---
+
+## Tech Stack
+
+### 💻 Software
+
+* JavaScript, Python, Java
+* REST & SOAP APIs
+* Data processing & automation
+
+### 🗄️ Databases
+
+* PostgreSQL, MongoDB
+
+### 🔌 Hardware & IoT
+
+* ESP8266, Raspberry Pi Pico, Arduino
+* Embedded systems & hardware integration
+
+### 🧰 Tools
+
+* Git, Docker, Linux
+* Fusion 360, SolidWorks, AutoCAD
+
+---
+
+## Other Projects
+
+### 🖨️ Custom FDM 3D Printer
+
+Designed and built a fully functional 3D printer from scratch  
+- CAD modeling, electronics, firmware configuration  
+- End-to-end integration of mechanical + electrical + software systems
+
+### 🌱 Crop Yield Prediction (Thesis)
+
+Data-driven system to recommend optimal crops based on location
+- Uses geospatial datasets and agricultural variables
+- Focus on predictive modeling & decision support
+
+---
+
+### [🌐 Portfolio](https://ruminini.github.io/)
+
+---
